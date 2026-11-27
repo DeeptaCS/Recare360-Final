@@ -1,0 +1,301 @@
+{
+  "model_version": "xgboost-202611271621",
+  "algorithm": "xgboost",
+  "trained_at": "2026-11-27T16:21:28.399822+00:00",
+  "dataset": "UCI Diabetes 130-US Hospitals (1999-2008)",
+  "cohort_rows": 99343,
+  "unique_patients": 69990,
+  "positive_rate": 0.11388824577474005,
+  "split": {
+    "method": "GroupShuffleSplit by patient_nbr",
+    "train_rows": 63807,
+    "validation_rows": 15734,
+    "test_rows": 19802
+  },
+  "selection_metric": "validation PR-AUC",
+  "candidates": {
+    "logistic_regression": {
+      "validation_pr_auc": 0.2070854389372545,
+      "validation_roc_auc": 0.6558079547942233,
+      "fit_seconds": 0.3,
+      "test_uncalibrated": {
+        "roc_auc": 0.6557033953000848,
+        "pr_auc": 0.20312380439208438,
+        "precision": 0.16746012854082362,
+        "recall": 0.634927797833935,
+        "f1": 0.2650216613298173,
+        "brier": 0.2287770882595735,
+        "threshold": 0.47145488001597724,
+        "confusion_matrix": {
+          "tn": 10591,
+          "fp": 6995,
+          "fn": 809,
+          "tp": 1407
+        },
+        "calibration": [
+          {
+            "bin": "0.2-0.3",
+            "n": 622,
+            "mean_predicted": 0.2782770491183672,
+            "observed_rate": 0.027331189710610933
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 5911,
+            "mean_predicted": 0.35829841604832474,
+            "observed_rate": 0.06428692268651666
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 6281,
+            "mean_predicted": 0.4451167469218885,
+            "observed_rate": 0.09520776946346123
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 4123,
+            "mean_predicted": 0.5460880959588558,
+            "observed_rate": 0.14625272859568275
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 1857,
+            "mean_predicted": 0.6407554877032896,
+            "observed_rate": 0.18039849219170706
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 656,
+            "mean_predicted": 0.7418625293606373,
+            "observed_rate": 0.24085365853658536
+          },
+          {
+            "bin": "0.8-0.9",
+            "n": 240,
+            "mean_predicted": 0.8418091570345058,
+            "observed_rate": 0.29583333333333334
+          },
+          {
+            "bin": "0.9-1.0",
+            "n": 112,
+            "mean_predicted": 0.943307958850499,
+            "observed_rate": 0.48214285714285715
+          }
+        ]
+      }
+    },
+    "random_forest": {
+      "validation_pr_auc": 0.20421435980777358,
+      "validation_roc_auc": 0.6668808829822862,
+      "fit_seconds": 4.1,
+      "test_uncalibrated": {
+        "roc_auc": 0.6637368921619224,
+        "pr_auc": 0.21024120993531056,
+        "precision": 0.17794970986460348,
+        "recall": 0.5812274368231047,
+        "f1": 0.27247725830336367,
+        "brier": 0.20014579504890032,
+        "threshold": 0.4713818419752789,
+        "confusion_matrix": {
+          "tn": 11636,
+          "fp": 5950,
+          "fn": 928,
+          "tp": 1288
+        },
+        "calibration": [
+          {
+            "bin": "0.1-0.2",
+            "n": 254,
+            "mean_predicted": 0.17313102147976414,
+            "observed_rate": 0.023622047244094488
+          },
+          {
+            "bin": "0.2-0.3",
+            "n": 2281,
+            "mean_predicted": 0.2635323253102981,
+            "observed_rate": 0.046470846120122755
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 5858,
+            "mean_predicted": 0.35299048708057656,
+            "observed_rate": 0.07135541140320929
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 5555,
+            "mean_predicted": 0.447256441202342,
+            "observed_rate": 0.10423042304230423
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 4544,
+            "mean_predicted": 0.5464505028106128,
+            "observed_rate": 0.1619718309859155
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 1205,
+            "mean_predicted": 0.633614812086134,
+            "observed_rate": 0.26639004149377593
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 105,
+            "mean_predicted": 0.7194782632269878,
+            "observed_rate": 0.47619047619047616
+          }
+        ]
+      }
+    },
+    "xgboost": {
+      "validation_pr_auc": 0.21173391433247296,
+      "validation_roc_auc": 0.6635012003761411,
+      "fit_seconds": 0.7,
+      "test_uncalibrated": {
+        "roc_auc": 0.6581414398391238,
+        "pr_auc": 0.20778380251485998,
+        "precision": 0.17980740294914235,
+        "recall": 0.5392599277978339,
+        "f1": 0.2696908147145114,
+        "brier": 0.23034945130348206,
+        "threshold": 0.5214084974924723,
+        "confusion_matrix": {
+          "tn": 12135,
+          "fp": 5451,
+          "fn": 1021,
+          "tp": 1195
+        },
+        "calibration": [
+          {
+            "bin": "0.2-0.3",
+            "n": 7,
+            "mean_predicted": 0.29329150915145874,
+            "observed_rate": 0.0
+          },
+          {
+            "bin": "0.3-0.4",
+            "n": 4552,
+            "mean_predicted": 0.37013503909111023,
+            "observed_rate": 0.05492091388400703
+          },
+          {
+            "bin": "0.4-0.5",
+            "n": 7251,
+            "mean_predicted": 0.4447343349456787,
+            "observed_rate": 0.08426423941525307
+          },
+          {
+            "bin": "0.5-0.6",
+            "n": 6502,
+            "mean_predicted": 0.550400972366333,
+            "observed_rate": 0.14810827437711474
+          },
+          {
+            "bin": "0.6-0.7",
+            "n": 1205,
+            "mean_predicted": 0.6250372529029846,
+            "observed_rate": 0.22904564315352696
+          },
+          {
+            "bin": "0.7-0.8",
+            "n": 285,
+            "mean_predicted": 0.7299249768257141,
+            "observed_rate": 0.4070175438596491
+          }
+        ]
+      }
+    }
+  },
+  "selected_test_metrics": {
+    "roc_auc": 0.6558292466603522,
+    "pr_auc": 0.2010765181081841,
+    "precision": 0.18028809704321455,
+    "recall": 0.5365523465703971,
+    "f1": 0.26988991033934856,
+    "brier": 0.09573042392730713,
+    "threshold": 0.1459459513425827,
+    "confusion_matrix": {
+      "tn": 12180,
+      "fp": 5406,
+      "fn": 1027,
+      "tp": 1189
+    },
+    "calibration": [
+      {
+        "bin": "0.0-0.1",
+        "n": 8689,
+        "mean_predicted": 0.0627562627196312,
+        "observed_rate": 0.06352859937852458
+      },
+      {
+        "bin": "0.1-0.2",
+        "n": 9200,
+        "mean_predicted": 0.13400717079639435,
+        "observed_rate": 0.13043478260869565
+      },
+      {
+        "bin": "0.2-0.3",
+        "n": 1571,
+        "mean_predicted": 0.2247457355260849,
+        "observed_rate": 0.21005728835136855
+      },
+      {
+        "bin": "0.3-0.4",
+        "n": 218,
+        "mean_predicted": 0.3537680506706238,
+        "observed_rate": 0.3394495412844037
+      },
+      {
+        "bin": "0.4-0.5",
+        "n": 71,
+        "mean_predicted": 0.4531697630882263,
+        "observed_rate": 0.4788732394366197
+      },
+      {
+        "bin": "0.5-0.6",
+        "n": 49,
+        "mean_predicted": 0.5108267068862915,
+        "observed_rate": 0.5102040816326531
+      },
+      {
+        "bin": "0.9-1.0",
+        "n": 4,
+        "mean_predicted": 0.9752366542816162,
+        "observed_rate": 0.25
+      }
+    ]
+  },
+  "features": [
+    "age_years",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "gender",
+    "race",
+    "admission_type",
+    "admission_source",
+    "discharge_group",
+    "max_glu_serum",
+    "a1c_result",
+    "insulin",
+    "med_change",
+    "diabetes_med",
+    "diag1_group"
+  ],
+  "excluded_for_leakage": [
+    "readmitted (target)",
+    "patients discharged as expired/hospice",
+    "any post-discharge information"
+  ],
+  "limitations": [
+    "Trained on 1999-2008 US diabetes-encounter data; may not generalise to other populations or eras.",
+    "Probabilities are isotonic-calibrated on a validation split; risk thresholds are configurable and NOT clinically validated.",
+    "Feature contributions are statistical associations in the model, not clinical causation."
+  ]
+}
